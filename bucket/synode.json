@@ -1,19 +1,19 @@
 {
-    "version": "0.9.0",
+    "version": "0.9.1",
     "architecture": {
         "64bit": {
-            "url": "https://app.synode.com.br/api/v1/cli/releases/0.9.0/synode_0.9.0_windows_amd64.zip",
+            "url": "https://app.synode.com.br/api/v1/cli/releases/0.9.1/synode_0.9.1_windows_amd64.zip",
             "bin": [
                 "synode.exe"
             ],
-            "hash": "3ef494c09c058717eb351ad5711579399d6176fd0021ce97a5857f08d55b8add"
+            "hash": "2accf807c3f53b874de3f404dfb14e1eec6014ba6cee67eb619b61358af26ad5"
         },
         "arm64": {
-            "url": "https://app.synode.com.br/api/v1/cli/releases/0.9.0/synode_0.9.0_windows_arm64.zip",
+            "url": "https://app.synode.com.br/api/v1/cli/releases/0.9.1/synode_0.9.1_windows_arm64.zip",
             "bin": [
                 "synode.exe"
             ],
-            "hash": "51482ee51e5e234de0f58d667caab4205663d238b8aed3b0d49f8f73c0e706f0"
+            "hash": "0bf65958ce7227fd8f0ec57626026d428e0c0fa0f6ab6ddbb346b2cea35a99fc"
         }
     },
     "homepage": "https://app.synode.com.br",
